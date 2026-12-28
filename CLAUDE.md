@@ -44,7 +44,7 @@ legacy/index-v1.html  ← de eerste versie (één bestand), alleen ter referenti
 - Schermtest: `npm run serve` in een ander venster, dan `npx playwright install chromium` (eenmalig) en `npm run screens`.
   Bekijk de schermafbeeldingen in `screens/`. Let vooral op dingen die buiten beeld vallen of over elkaar heen staan.
 - Na een inhoudelijke wijziging: verhoog `CACHE` in `site/sw.js`, zodat telefoons de nieuwe versie ophalen.
-- Live: https://wiskunde.chrizzly.nl via deploybase, output folder `site`. Elke push naar `main` gaat direct live
+- Live: https://wiskunde.chrizzly.nl (blokhut.chrizzly.nl stuurt door; Blokhut is de werknaam) via deploybase, output folder `site`. Elke push naar `main` gaat direct live
   naar Cato's telefoon: eerst `npm test`, en onaf werk op een aparte branch. Alles buiten `site/` komt niet online.
 
 ## Een vraagmaker

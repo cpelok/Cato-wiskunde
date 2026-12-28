@@ -4,7 +4,7 @@ Oefenapp voor Getal & Ruimte havo/vwo 1, deel 1. Werkt als website en als app op
 
 ## Online zetten
 
-De app staat op https://wiskunde.chrizzly.nl, gehost bij deploybase. Elke push naar `main` zet de app
+De app staat op https://wiskunde.chrizzly.nl (https://blokhut.chrizzly.nl stuurt daarheen door), gehost bij deploybase. Elke push naar `main` zet de app
 automatisch live. Deploybase publiceert alleen de map **site** (root folder: leeg, output folder: `site`,
 geen build-stap); de rest van de repo komt niet online.
 
