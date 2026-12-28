@@ -1,6 +1,6 @@
 // Service worker: eerst het netwerk (zo krijg je altijd de nieuwste versie),
 // zonder internet uit de opslag. Na één keer online openen werkt de app ook offline.
-const CACHE = 'cato-wiskunde-v2';
+const CACHE = 'cato-wiskunde-v3';
 self.addEventListener('install', e => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'index.html', 'styles.css', 'manifest.webmanifest'])).catch(() => {}));
