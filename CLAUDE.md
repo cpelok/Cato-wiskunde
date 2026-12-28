@@ -34,6 +34,7 @@ tests/
   boek.test.js        ← antwoorden uit het boek die de rekenkern exact moet geven
   screens.mjs         ← Playwright: alle vraagsoorten op telefoonformaat, licht en donker
 design/icon/          ← bron van het app-icoon Blokhut (gen.py → SVG → PNG's in site/icons/), niet online
+PLAN.md               ← plan voor Blokhut met meerdere vakken (fasering, huisstijl, publiek maken)
 legacy/index-v1.html  ← de eerste versie (één bestand), alleen ter referentie
 ```
 
